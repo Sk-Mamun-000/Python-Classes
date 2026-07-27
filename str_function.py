@@ -1,0 +1,6 @@
+str = ("i am learning python from apna college")
+print(str.endswith("college"))
+print(str.capitalize())
+print(str.replace("python", "Java"))
+print(str.find("learning"))
+print(str.count("o"))
